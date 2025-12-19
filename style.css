@@ -1,0 +1,9 @@
+body {
+    /* É aqui que a caixa "aparece" */
+    background-color: #f0f0f0;   /* Cor de fundo cinza claro */
+    border: 2px solid #3498db;   /* Uma borda azul sólida */
+    padding: 50px;                /* Espaço entre o texto e a borda */
+    width: 300px;                 /* Largura da caixa */
+    border-radius: 8px;           /* Arredonda os cantos */
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.1); /* Uma sombra leve */
+}
